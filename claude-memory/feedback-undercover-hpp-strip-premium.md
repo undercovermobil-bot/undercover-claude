@@ -18,4 +18,12 @@ updated: 2026-11-19
 - `data\hpp_models.json` hanya berisi HPP polos; tambahan strip hanya ada di kode.
 - Sebelum bilang "skrip belum memodelkan X", baca dulu kodenya (saya keliru soal ini 2026-11-19).
 
+# HPP Exclusive = ±Rp500.000 (angka user)
+
+**Aturan:** HPP Exclusive dihitung **±Rp500.000/pcs** (angka kasar dari user, 2026-11-19; ditegaskan lagi 2026-11-30). Jangan pakai kolom HPP Exclusive di GSheet "[Cover Mobil] Produk dan Price" (Mei 2026: 588–728rb).
+
+**Why:** pada 2026-11-30 saya memakai sheet lama dan menyimpulkan Exclusive Innova/Fortuner/Pajero Sport rugi di XBP, padahal dengan Rp500rb marginnya masih ±14–16%. Angkanya sudah ada di catatan chat 18 Nov, tapi tidak saya temukan.
+
+**How to apply:** sebelum menghitung margin dengan HPP yang "tidak ada di sheet", cari juga di `20 Chats/`. Sebut bahwa angkanya kasar (selisih Rp50rb = ±4–5 poin margin).
+
 Terkait: [[project-undercover-margin]], [[hpp-per-merk-README]], [[2026-11-18 Audit Shopee Smartprotection iklan campaign affiliate]].

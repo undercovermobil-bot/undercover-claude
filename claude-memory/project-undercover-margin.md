@@ -322,3 +322,21 @@ Link: https://seller-id.tokopedia.com/promotion/campaign/detail/<ID>
 - **Voucher Boost** (7678903026850629393, sub Gajian Nov & 12.12): gratis; produk DIDAFTARKAN OTOMATIS oleh TikTok Shop (298 produk) dengan harga = L30D; harga dikunci hanya 25 Nov-1 Des 07.00 dan 1-13 Des 07.00; voucher platform s/d 20% untuk penjual XBP. Kalau daftar di beberapa link, harga terendah yang aktif. TEMUAN: 62 produk motor dikunci Rp110-130rb (harga jual 196-206rb sejak 13 Nov) dan 46 produk mobil Reguler 3-42% di bawah harga eceran (28 di antaranya >=20%, mis. HiAce 583->337rb, Vellfire 460->317rb).
 - **XBP yang sudah terdaftar** (7685436018073585415, 80 produk) = sub-campaign XBP Gajian Nov & 12.12 yang sama; rentang 25 Sep-31 Des hanya tanggal sistem, voucher aktif 25 Nov-13 Des. Koreksi 28 Nov ("mungkin aktif 21-23 Des") DIBATALKAN: XBP tidak bertumpuk dengan JOINT Desember.
 - **Aturan L30D**: diskon penjual/harga campaign yang dibayar pembeli menjadi batas atas harga campaign berikutnya selama 30 hari (diskon yang ditanggung TikTok tidak dihitung, kecuali Flash Sale).
+
+## Ruang diskon penjual Exclusive (2026-11-30, SEMENTARA - HPP belum dikonfirmasi)
+- Sumber HPP: GSheet "[Cover Mobil] Produk dan Price" (ID 1xn65KPwe5xs4sSroDoMkv_E3X2oQANDHj71KhDAAi1Y, diubah 14 Mei 2026): Exclusive Brio G2 588rb, Vios G3 660rb, Innova G2/G3 720rb, Fortuner 728rb. Premium Avanza 400rb. HPP Reguler di sheet itu usang (Avanza 108,8rb vs terkini 182,5rb), jadi HPP Exclusive bisa saja juga sudah naik.
+- Asumsi biaya + iklan 33,6% (historis TikTok Okt; batas komisi per item untuk barang mahal belum diperhitungkan).
+- Harga coret: Vios 1.163rb, Fortuner 1.206rb (Voucher Boost); Brio ~1.180rb, Innova ~1.201rb (turunan dari harga live Shopee 20 Nov, diskon ~12%).
+- Margin pada diskon 0/5/10%: Brio 16,6/13,9/11,0; Vios 9,7/6,7/3,3; Innova 6,5/3,3/-0,2; Fortuner 6,0/2,9/-0,7. Diskon maks untuk margin 5%: Brio ~18%, Vios ~7%, Innova ~2%, Fortuner ~1%.
+- Saran: mobil kecil 5-10%, sedang maks 5%, besar 0%.
+
+## Exclusive di campaign co-funded TikTok (2026-11-30, HPP belum dikonfirmasi)
+- Tier XBP (ID 7685436018073585415), penjual 35%: 10% (s/d 1-1,2jt); 20% maks 250rb (tanggungan 87,5rb); 25% maks 300rb (105rb); 30% maks 500rb min 500rb (175rb); 35% maks 1jt min 1,8jt (peak day). Untuk 1 pcs Exclusive ±1,2jt: 25% = 105rb (8,75%), 30% = ±126rb (10,5%). Cart Booster = 28rb (±2,4%).
+- Margin tanpa diskon penjual (biaya + iklan 33,6%): tanpa campaign / Cart Booster / XBP 25% / XBP 30% -> Brio 16,6/14,2/7,8/6,1; Vios 9,7/7,2/0,9/-0,9; Innova 6,5/4,2/-2,3/-4,1; Fortuner 6,0/3,7/-2,7/-4,5.
+- TEMUAN: di XBP 80 produk UC ada 3 Exclusive berstatus Disetujui: Pajero Sport (harga campaign 1.212rb), Fortuner (1.205rb), Innova (1.200rb) -> rugi di voucher 25-30% menurut asumsi ini. Saran: tarik ketiganya (belum dilakukan; keputusan user).
+- Catatan: teks detail sub-campaign masih menulis periode voucher lama (23-29 Okt, 2-12 Nov), sedangkan campaign induk 25 Nov-13 Des.
+
+## KOREKSI 2026-11-30: HPP Exclusive = Rp500rb (menggantikan dua bagian Exclusive di atas)
+- HPP kasar dari user Rp500rb/pcs, lihat [[feedback-undercover-hpp-strip-premium]]. Angka 588-728rb (sheet Mei) TIDAK dipakai; kesimpulan "mobil besar rugi / tarik 3 Exclusive dari XBP" DICABUT.
+- Biaya + iklan 33,6%, tanpa affiliate (-3,7 poin). Margin tanpa campaign / Cart Booster / XBP 25% / XBP 30%: harga 1.009rb 16,8/14,1/8,1/6,3; 1.163rb 23,4/21,0/14,7/12,9; 1.200rb 24,7/22,4/16,0/14,2; 1.212rb 25,1/22,8/16,5/14,6.
+- Diskon penjual maks (margin 5%) tanpa voucher: 1.009rb ±19%, 1.163rb ±30%, 1.200rb ±32%; bersamaan XBP 30%: ±2%, ±15%, ±18%.
