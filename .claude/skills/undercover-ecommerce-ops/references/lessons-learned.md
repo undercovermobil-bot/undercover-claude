@@ -62,5 +62,12 @@ Format: `YYYY-MM-DD | konteks | pelajaran`. Tambahkan di bawah, jangan menulis u
 - Profil Chrome per toko tersambung sebagai browser terpisah di Claude in Chrome; cek nama toko di pojok kanan atas Seller Centre sebelum mengunduh.
 - Tanggal bisa diatur lewat URL (`from`/`to` unix WIB + `group=custom`), tidak perlu klik kalender. Laporan masuk daftar "Laporan Terakhir" dulu, tunggu tombol Download.
 - Nama file sama antar toko: selalu cek `Username` dan `Periode` di dalam CSV sebelum menyalin ke folder toko.
-- Keputusan user: sumber data = marketplace langsung, bukan BigSeller; tanya dulu sebelum memindahkan file.
+- Sumber data dashboard margin: sebelum Okt 2026 BigSeller, mulai Okt marketplace langsung (keputusan 10 Nov, dikonfirmasi 27 Nov). Tanya dulu sebelum memindahkan file.
+- File TikTok Product data tidak memuat nama toko; bila nama produk tanpa merek, buktikan pemilik dengan membandingkan biaya harian dengan sumber lain.
 
+
+## 2026-11-28: cek batas harga campaign Shopee (nominasi)
+- Batas per variasi = `pricing_application_info.max_campaign_entry_price`; daftar draf lewat `POST /api/mkt/cmt/preview/preview_list` `{session_id, entity_type:[2]}`, nominasi lama lewat `/api/mkt/cmt/nominated/nominated_entity_list` (`entity_tab:0, page_num, page_size:10`). Harga x100.000. Hanya baca.
+- "Syarat naik?" dijawab dengan membandingkan batas per variasi dengan nominasi sesi sebelumnya, bukan dari persen di kolom Diskon (pembulatan ke bawah dari Harga Awal).
+- Bandingkan juga harga di draf dengan batas: bisa ada isian jauh di bawah batas yang tidak diberi tanda merah.
+- Browser bawaan tidak login Shopee; nama profil Chrome berubah-ubah (28 Nov: Browser 7 = undercoverautocare, Browser 3 = otoprotection). Minta izin pakai Claude in Chrome lalu cek nama toko di halaman.
