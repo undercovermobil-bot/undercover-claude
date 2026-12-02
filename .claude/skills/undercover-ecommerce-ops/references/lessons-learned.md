@@ -71,3 +71,22 @@ Format: `YYYY-MM-DD | konteks | pelajaran`. Tambahkan di bawah, jangan menulis u
 - "Syarat naik?" dijawab dengan membandingkan batas per variasi dengan nominasi sesi sebelumnya, bukan dari persen di kolom Diskon (pembulatan ke bawah dari Harga Awal).
 - Bandingkan juga harga di draf dengan batas: bisa ada isian jauh di bawah batas yang tidak diberi tanda merah.
 - Browser bawaan tidak login Shopee; nama profil Chrome berubah-ubah (28 Nov: Browser 7 = undercoverautocare, Browser 3 = otoprotection). Minta izin pakai Claude in Chrome lalu cek nama toko di halaman.
+
+## 2026-12-02: unduh lewat Claude in Chrome
+- Klik unduh harus klik mouse asli (klik lewat JavaScript tidak menghasilkan file). Siapkan laporan dengan JavaScript, lalu sebelum klik cek `document.elementFromPoint` = tombol Download baris laporan yang dituju; jika bukan, lempar error supaya batch berhenti.
+- Klik koordinat buta pernah membuka panel "Voucher Spesial Toko" yang punya tombol Konfirmasi pengaturan iklan. Jangan klik tanpa cek; setelah salah klik periksa Riwayat Pengaturan Iklan.
+- Shopee hanya mau membuat satu laporan per muat halaman lewat JavaScript: satu laporan per navigasi. Popup promo (saldo habis, misi hadiah) tutup lewat tombol X, jangan klik tombol aksinya.
+- Koneksi ekstensi Chrome bisa putus di tengah batch panjang; simpan hasil ke Drive (salin.py) sebelum lanjut dan periksa halaman sebelum mengulang.
+- Lazada tidak bisa diunduh bila belum login; minta user login.
+
+## 2026-12-02: unduh penjualan bulanan dan iklan Lazada lewat Claude in Chrome
+- Tentukan toko tiap file unduhan dari ISI (nama produk/ID pesanan cocok dengan file bulan lalu, merek di judul produk Lazada), bukan dari urutan atau nama file. Lazada hex/`S...xlsx` tidak membawa nama toko di nama file.
+- Income Shopee (Keuangan > Penghasilan Saya) meminta verifikasi password Shopee: berhenti dan minta user; jangan isi password.
+- Lazada: pesanan = Pesanan > Atur Periode > Ekspor > Export All (unduh otomatis). Income = Keuangan > Pendapatan Saya > Detail Pendapatan > Unduh > Detail pesanan (excel), lalu "Download Result File" di Riwayat Ekspor. Iklan = Promosi Berbayar > Laporan > Promosi Max > Rincian > Produk Promosi (bukan Solusi Di Platform).
+- Kalender Lazada/TikTok: pakai "<" untuk mundur bulan, hitung baris kalender dari tangkapan layar penuh (baris keenam untuk 30 Nov), cek rentang dengan zoom sebelum OK.
+- Popup chat LISA Lazada menutupi kolom tanggal: tutup lewat X.
+- Loader margin: file Onhold TikTok kini digabung semua (terbaru menang per pesanan), jadi file Okt dan Nov boleh hidup berdampingan.
+- Income Shopee (Penghasilan Saya > Sudah Dilepas): setelah user verifikasi password, pakai URL `finance/income?type=2&dateRange=YYYYMMDDYYYYMMDD` untuk rentang; tunggu tabel termuat sebelum klik Export; popover laporan dibuka lewat ikon kecil di kanan Export (toggle). File besar (Undercover) butuh ~1,5 menit.
+- Laporan iklan Lazada (Promosi Max > Rincian > Produk Promosi, sheet Adgroup): satu file bisa memuat banyak hari; laporan yang dibuat di hari yang sama dengan tanggal datanya masih parsial. Untuk tiap hari pakai laporan terbaru yang dibuat setelah hari itu berakhir (`scan_lazada_ads`). Hari sebelum laporan pertama dihitung 0 dan harus ditandai Sebagian, jangan dibilang Lengkap.
+- Rasio iklan gabungan (CPC, CPM, CR): pembilang dan penyebut harus dari platform yang sama. TikTok GMV Max tidak punya klik/impresi di laporan kampanye (hanya di tab Materi iklan), jadi biaya dan order TikTok jangan ikut dibagi klik Shopee/Lazada.
+
