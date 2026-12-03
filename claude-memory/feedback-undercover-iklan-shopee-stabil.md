@@ -3,7 +3,7 @@ name: feedback-undercover-iklan-shopee-stabil
 description: Iklan GMV Max Shopee - jangan ubah target ROAS/modal terlalu sering, plus cara membaca tanggal upload foto Shopee dari ID gambar
 type: feedback
 tags: [undercover, shopee, iklan, gmv-max, foto, kompetitor]
-updated: 2026-11-20
+updated: 2026-12-03
 ---
 
 # Iklan GMV Max Shopee: stabilitas pengaturan + tanggal foto
@@ -25,3 +25,7 @@ updated: 2026-11-20
 - Dipakai untuk melihat kapan kompetitor mengganti foto utama: lihat [[2026-11-18 Audit Shopee Smartprotection iklan campaign affiliate]].
 
 Terkait: [[project-undercover-dashboard]], [[feedback-undercover-foto-marketplace-lessons]]
+
+## Pelajaran 3 Des 2026 (Smartprotection)
+- Menurunkan target ROAS iklan produk yang bagus (10-18 Nov, sebagian atas saran Claude) menaikkan belanja +35% tanpa menambah penjualan iklan (-12%); ROAS 8,7 -> 5,7. Jangan menyarankan menurunkan target ROAS hanya karena ROAS sedang tinggi; uji satu iklan dulu dan bandingkan penjualan, bukan hanya belanja.
+- Detail: [[2026-12-03 Cek porsi iklan Shopee Smartprotection]].

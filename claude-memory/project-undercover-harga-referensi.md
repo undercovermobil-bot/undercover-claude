@@ -2307,3 +2307,43 @@ Export OP 27 Nov (Shopee `mass_update_sales_info_476733837_...`, TikTok all_info
 per SKU dari file SP final (10-12), bukan dari nama listing OP yang tidak seragam. Pengecualian: DHT-FRZ (dua harga) -> lewat nama
 (Rocky 296rb, Feroza/Taft 337rb); SKU yang tidak ada di SP -> lewat prefix (Corolla Gen lama di TikTok 15 baris, Evalia 1 baris).
 Transparan (T) dilewati. Hasil: Shopee 3.720 baris, TikTok 3.885 baris (110 produk); semua turun 23-55rb. Skrip `tulis_op.py`.
+
+## 2026-12-03: batas diskon campaign dengan harga baru SP & OP
+
+- User: sheet "Harga jual 2%" **hanya untuk Smartpro dan Otoprotection**; Undercover dan Otonation tidak ikut perubahan harga ini. Target: harga baru + HPP sheet -> margin 2%.
+- Biaya sheet 42,75% (sama untuk SP & OP): diskon maks agar margin 2% = Reguler 0,1-0,2% (impas 3,6%), strip 1,4-2,3% (HPP strip diasumsikan +20rb). Diskon 6%: Reguler -1,5%.
+- Harga awal agar diskon 4% / 6% tetap 2% (Reguler): 7pcs 274/280rb, 6pcs 306/313rb, 5pcs 351/359rb, 4pcs 419/427rb, 3pcs 531/542rb.
+- Pembanding: bila Event Toko 5,5% = jatah diskon campaign -> Reguler +-9%; biaya aktual Okt -> SP +-6,6%, OP +-20,9% (OP hanya 54 pesanan, iklan 24 dari 31 hari).
+- Belum dikonfirmasi: arti "Event Toko 5,5%". Harga yang tayang di toko tidak dicek.
+
+### 2026-12-03 (lanjutan): Event Toko = jatah diskon campaign
+- User mengonfirmasi `Event Toko 5,5%` adalah jatah diskon campaign; hitungan user: maks 5,5%.
+- Maks sebenarnya agar margin 2%: Reguler 9,1-9,2%, strip 10,3-11,2% (HPP strip +20rb), karena potongan persen dihitung dari harga setelah diskon. 5,5% hanya berlaku bila biaya lain tetap dari harga awal.
+- Diverifikasi di Income Shopee Nov 2026: admin 8,25% dan Gratis Ongkir XTRA 5,5% dari (harga produk setelah diskon - voucher penjual), SP 129/129 pesanan, OP 56/56; Promo XTRA+ 6,5% SP 129/129.
+- Harga promo terendah Reguler per pcs/roll: 7=239.000, 6=267.000, 5=306.200, 4=365.100, 3=463.200. Strip: 271.900 / 299.900 / 339.100 / 398.000 / 496.100.
+
+### 2026-12-03 (lanjutan 2): daftar harga campaign terendah + rekomendasi per campaign
+- File: `Documents\Undercover\out\Harga campaign terendah SP & OP 2026-12-03.xlsx` (per produk, per variasi, asumsi bisa diubah). Detail kondisi toko: [[2026-12-03 Rekomendasi diskon campaign SP dan OP]].
+- Harga baru sudah tayang di Shopee OP (3.720 variasi) dan SP (3.883): sebaran harga cocok dengan file upload.
+- Rekomendasi (diskon dari Harga Awal): Promo Toko 2% (jangan 3%); Flash Sale Toko maks 2%; Produk Nominasi / Promo Puncak 4%; VIP reguler +-5,9%; VIP puncak +-7,9% hanya dengan voucher maks 3%; Cuci Gudang/Brand/Bundle (+-8,4%) lewati; Produk Favorit & Pasti Diskon 50% jangan.
+- Voucher Co-Fund (penjual 50%): 3% dan 5% aman; 8% aman di hari biasa, tetapi menumpuk di harga campaign membuat Reguler turun di bawah 2%.
+- Custom strip SP dijual seharga Reguler: margin di bawah target bila HPP strip +20rb; jangan diikutkan campaign.
+
+### 2026-12-03 (lanjutan 3): biaya aktual vs sheet + koreksi harga acuan
+| % dari harga produk | Sheet | SP Okt | SP Nov | OP Okt | OP Nov |
+|---|---|---|---|---|---|
+| Iklan | 8 | 15,6 | 19,2 | 11,7 | 10,8 |
+| Admin | 8,25 | 8,2 | 8,15 | 8,24 | 8,17 |
+| Gratis Ongkir XTRA | 5,5 | 5,47 | 5,43 | 5,49 | 5,45 |
+| Promo XTRA | 6,5 | 5,04 | 6,42 | 4,49 | 4,46 |
+| SPayLater | 2,5 | 0,24 | 0,07 | 0 | 0 |
+| Affiliate | 6,5 | 2,35 | 2,39 | 0,38 | 0,42 |
+| Lain + biaya proses | - | 1,19 | 0,87 | 0,41 | 0,34 |
+| Total tanpa voucher | 37,25 | 38,1 | 42,5 | 30,7 | 29,7 |
+| Voucher seller + co-fund | (jatah diskon) | 0,59 | 1,22 | 0,14 | 0,92 |
+
+Sumber: Income "sudah dilepas" Okt & Nov 2026 (SP 126/129 pesanan, OP 60/56); iklan = belanja Shopee Ads / omzet toko (BigSeller, Nov 1-25). Belum dicek: PPN iklan. Sebagian besar data Nov sebelum harga baru.
+Maks diskon dari Harga Awal agar margin 2% (Reguler, biaya aktual): SP Nov +-0,6%, SP Okt +-7,8%, OP Okt +-18%, OP Nov +-19%. SP pada diskon 2% butuh iklan <= +-18% omzet, pada 6% <= +-16% (biaya lain Nov).
+
+- Koreksi: harga campaign publik satu hari bisa menurunkan batas VIP berikutnya (data UC 25/30 Nov); voucher tampaknya tidak. Detail: [[2026-12-03 Rekomendasi diskon campaign SP dan OP]].
+- Rekomendasi diskon per campaign memakai biaya sheet: untuk SP belum memenuhi 2% selama iklan +-19% omzet.

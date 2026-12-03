@@ -27,3 +27,7 @@ Artifact (tipe Data, privat): https://claude.ai/artifact/QvRZmXC6QxPAtEmtn3YVbg 
 - Foto kompetitor: lihat [[feedback-undercover-iklan-shopee-stabil]].
 
 Terkait: [[project-undercover-margin]], [[2026-11-18 Audit Shopee Smartprotection iklan campaign affiliate]], [[feedback-undercover-hpp-strip-premium]].
+
+## 2026-12-03: Smartprotection
+Shopee: impresi/pengunjung Nov setinggi Agustus; yang turun konversi (6,7% Jun -> 3,6% Nov) dan penjualan video affiliate. TikTok naik (GMV 30 hari +239%), rating toko 3,7 karena respons chat. Detail: [[2026-12-03 Analisa funnel Shopee dan TikTok Smartprotection]].
+Lanjutan (3 Des sore): respons chat TikTok telat terutama Sabtu/Minggu (9 dari 10); listing Shopee SP Innova/Avanza/Kijang/Brio tanpa video, penjual laris memakai video mobil asli. Detail: [[2026-12-03 Skor toko TikTok dan banding kompetitor Smartprotection]].

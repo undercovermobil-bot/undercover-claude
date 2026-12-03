@@ -43,6 +43,9 @@ Belum ada foto: ±50 produk Signature lain, semua produk **Transparan**, dan **X
 - SKU induk Veloz Shopee masih `CVR0163-STP=R` (perubahan lewat upload media diabaikan Shopee; perbaiki di halaman produk). SKU induk Rocky Shopee kosong sejak awal.
 - Kijang: file Elite/Epic pernah tertukar nama (diperbaiki 2026-10-31); `EPIC TRITON-2` dan `ELITE GRAND LIVINA-1` di Drive set 1–30 masih cacat, sheet memakai link ibb.co.com pengganti.
 
+## Temuan 2026-12-03
+- `SMARTPRO NEW\SIGNATURE INNOVA-5.png`: caption hanya "Signature", tulisan "Biru Benhur" tidak ada. Belum diperbaiki.
+
 ## TODO
 - [ ] Unggah `TikTok_60+_atribut-impor-dan-foto_48produk_allinfo.xlsx` (All Information) — atribut "Imported goods"=Tidak + foto baru dalam satu file. Catatan: asumsi "Tidak" (produksi lokal); konfirmasi ke user bila ada produk barang impor.
 - [ ] Unggah Shopee 31–60 (batch 1–5), Lazada foto produk lalu varian; cek hasil, ulang yang gagal.

@@ -90,3 +90,7 @@ Format: `YYYY-MM-DD | konteks | pelajaran`. Tambahkan di bawah, jangan menulis u
 - Laporan iklan Lazada (Promosi Max > Rincian > Produk Promosi, sheet Adgroup): satu file bisa memuat banyak hari; laporan yang dibuat di hari yang sama dengan tanggal datanya masih parsial. Untuk tiap hari pakai laporan terbaru yang dibuat setelah hari itu berakhir (`scan_lazada_ads`). Hari sebelum laporan pertama dihitung 0 dan harus ditandai Sebagian, jangan dibilang Lengkap.
 - Rasio iklan gabungan (CPC, CPM, CR): pembilang dan penyebut harus dari platform yang sama. TikTok GMV Max tidak punya klik/impresi di laporan kampanye (hanya di tab Materi iklan), jadi biaya dan order TikTok jangan ikut dibagi klik Shopee/Lazada.
 
+## 2026-12-03: cek porsi iklan Shopee
+- Porsi iklan = belanja / penjualan "siap dikirim" (Seller Center `/api/mydata/v3/dashboard/key-metrics/`), bukan penjualan yang diklaim iklan (bisa melebihi total toko).
+- Read-only iklan: `/api/pas/v1/homepage/query/` (daftar per iklan, campaign_type new_cpc_homepage), `report/get_time_graph/` (agg_interval 96 = harian), `operation_log/query/` (campaign_id), kata kunci Iklan Toko: `report/get/` agg_type keyword + `shop/manual/list_keyword_with_recommended_price/`.
+- Menurunkan target ROAS menaikkan belanja belum tentu menambah penjualan.

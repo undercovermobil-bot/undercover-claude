@@ -374,3 +374,6 @@ Link: https://seller-id.tokopedia.com/promotion/campaign/detail/<ID>
 - HPP kasar dari user Rp500rb/pcs, lihat [[feedback-undercover-hpp-strip-premium]]. Angka 588-728rb (sheet Mei) TIDAK dipakai; kesimpulan "mobil besar rugi / tarik 3 Exclusive dari XBP" DICABUT.
 - Biaya + iklan 33,6%, tanpa affiliate (-3,7 poin). Margin tanpa campaign / Cart Booster / XBP 25% / XBP 30%: harga 1.009rb 16,8/14,1/8,1/6,3; 1.163rb 23,4/21,0/14,7/12,9; 1.200rb 24,7/22,4/16,0/14,2; 1.212rb 25,1/22,8/16,5/14,6.
 - Diskon penjual maks (margin 5%) tanpa voucher: 1.009rb ±19%, 1.163rb ±30%, 1.200rb ±32%; bersamaan XBP 30%: ±2%, ±15%, ±18%.
+
+## 2026-12-03: porsi biaya aktual SP & OP (Shopee)
+Tanpa voucher: SP Okt 38,1% / Nov 42,5%; OP Okt 30,7% / Nov 29,7% (sheet harga: 37,25%). Pembeda terbesar: iklan (SP 19%), affiliate dan SPayLater jauh di bawah asumsi. Tabel: [[project-undercover-harga-referensi]].
