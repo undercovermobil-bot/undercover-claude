@@ -28,3 +28,4 @@
 - [feedback-undercover-iklan-shopee-stabil](feedback-undercover-iklan-shopee-stabil.md) — Iklan GMV Max Shopee - jangan ubah target ROAS/modal terlalu sering, plus cara membaca tanggal upload foto Shopee dari ID gambar
 - [project-undercover-analisa-toko](project-undercover-analisa-toko.md) — Dashboard analisa per toko (9 toko, halaman per toko) - penjualan, iklan, organik, funnel, diagnosa, lantai diskon, aksi; data 26 Nov 2026
 - [project-undercover-faq-smartprotection](project-undercover-faq-smartprotection.md) — FAQ chat Shopee dan TikTok Smartprotection (draf 3 Des 2026), lokasi fiturnya, dan fakta sumber jawabannya
+- [project-undercover-banner-1212-dekorasi-toko](project-undercover-banner-1212-dekorasi-toko.md) — Pasang banner campaign 12.12 di Dekorasi Toko semua marketplace (7 Des 2026): status per toko, cara kerja Shopee Seller Centre, jebakan, dan sisa pekerjaan
