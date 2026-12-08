@@ -377,3 +377,13 @@ Link: https://seller-id.tokopedia.com/promotion/campaign/detail/<ID>
 
 ## 2026-12-03: porsi biaya aktual SP & OP (Shopee)
 Tanpa voucher: SP Okt 38,1% / Nov 42,5%; OP Okt 30,7% / Nov 29,7% (sheet harga: 37,25%). Pembeda terbesar: iklan (SP 19%), affiliate dan SPayLater jauh di bawah asumsi. Tabel: [[project-undercover-harga-referensi]].
+
+## Batas diskon motor Undercover, margin minimal 5% (2026-12-08)
+- Harga: dasar 196rb, strip 206rb, Jumbo 235rb / Jumbo strip 245rb; HPP 99.083 / 118.944.
+- Terburuk (biaya sheet 40,95% termasuk iklan + affiliate 8%): 6,5 / 11,0 / 6,4 / 10,2%. Dengan Event Toko (42,95%): 2,9 / 7,6 / 2,8 / 6,7%.
+- Biaya riil: Shopee (34,3%) 16,7 / 20,8 / 16,6 / 20,0%; TikTok (33,6%) 17,7 / 21,7 / 17,6 / 20,9%.
+- Saran: dasar dan Jumbo 6%, strip 10%, tanpa voucher/flash sale tambahan. Keputusan 12 Nov (diskon 10%) di kasus terburuk hanya margin 2,9% untuk dasar.
+- Voucher co-funded di TikTok mengurangi ruang: XBP 20% -> diskon maks ~7%; Cart Booster -> ~4,5%.
+- Belum dicek: apakah produk motor masih terkunci 110-130rb di Voucher Boost UC s/d 13 Des (browser saat itu login Smartprotection). Di 110rb rugi ~24%.
+
+- **2026-12-08 cek Voucher Boost UC:** 197 produk motor Terjadwal; 195 di diskon 6% (didaftarkan Penjual), Ducati Diavel Reguler 230rb (2%), Premium Ninja ZX-6R 330rb (0%). Tidak ada lagi harga 110-130rb yang aktif (1 produk lama berstatus Berakhir). Total campaign 430 produk (349 Terjadwal).
